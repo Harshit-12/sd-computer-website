@@ -5,12 +5,14 @@ import Laptops from './pages/products/Laptops'
 import Macbooks from './pages/products/Macbooks'
 import Printers from './pages/products/Printers'
 import CCTV from './pages/products/CCTV'
-
+import ComputerLabSetup from './pages/services/ComputerLabSetup'
 import Navbar from './components/Navbar'
 import Footer from './components/Footer'
 import WhatsAppButton from './components/WhatsAppButton'
 import Accessories from './pages/products/Accessories'
-
+import CCTVInstallation from './pages/services/CCTVInstallation'
+import ComputerRepair from './pages/services/ComputerRepair'
+import AccessoriesServices from './pages/services/AccessoriesServices'
 function ProductLayout({ children }) {
   return (
     <>
@@ -54,6 +56,38 @@ export default function App() {
               <Accessories />
             </ProductLayout>
             }
+/>
+            <Route
+              path="/services/computer-lab-setup"
+              element={
+                <ProductLayout>
+                  <ComputerLabSetup />
+                </ProductLayout>
+            }
+          />
+          <Route
+          path="/services/cctv-installation"
+          element={
+            <ProductLayout>
+              <CCTVInstallation />
+            </ProductLayout>
+          }
+/>
+    <Route
+    path="/services/computer-repair"
+    element={
+    <ProductLayout>
+      <ComputerRepair />
+    </ProductLayout>
+       }
+/>
+        <Route
+  path="/services/computer-accessories"
+  element={
+    <ProductLayout>
+      <AccessoriesServices />
+    </ProductLayout>
+  }
 />
         <Route
           path="*"
