@@ -381,7 +381,7 @@ Thank you.
 
           <div>
             <img
-              src="https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1100&q=85"
+              src="../../../images/cp-plus.png"
               alt="CCTV security cameras and surveillance equipment"
               className="h-[320px] w-full rounded-2xl object-cover shadow-lg"
             />
@@ -658,7 +658,7 @@ Thank you.
 
           <div>
             <img
-              src="https://images.unsplash.com/photo-1558008258-3256797b43f3?auto=format&fit=crop&w=1100&q=85"
+              src="../../../images/camera-install.png"
               alt="Security camera surveillance system installed at a property"
               loading="lazy"
               className="h-[350px] w-full rounded-2xl object-cover shadow-lg sm:h-[460px]"

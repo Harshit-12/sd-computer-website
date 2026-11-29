@@ -543,7 +543,7 @@ Thank you.
 
           <div className="order-1 lg:order-2">
             <img
-              src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1100&q=85"
+              src="../../../images/projector-repair.png"
               alt="Projector and presentation equipment in a professional training room"
               className="h-[330px] w-full rounded-2xl object-cover shadow-lg sm:h-[440px]"
             />
