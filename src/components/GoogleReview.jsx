@@ -21,7 +21,7 @@ export default function GoogleReview() {
           </h2>
 
           <p className="mx-auto mt-4 max-w-2xl leading-7 text-blue-100">
-            Your feedback helps S.D. COMPUTER grow and serve our customers
+            Your feedback helps S.D. COMPUTERS grow and serve our customers
             better. If you've shopped with us or used our services,
             please share your genuine experience on Google.
           </p>

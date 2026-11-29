@@ -153,7 +153,7 @@ const faqs = [
   {
     question: 'Do you provide doorstep laptop repair in Kanpur?',
     answer:
-      'Yes. S.D. COMPUTER offers doorstep pickup and delivery for eligible laptop and desktop repair requests in Kanpur. Pickup and delivery availability depends on your location and service arrangements. Contact us to confirm.',
+      'Yes. S.D. COMPUTERS offers doorstep pickup and delivery for eligible laptop and desktop repair requests in Kanpur. Pickup and delivery availability depends on your location and service arrangements. Contact us to confirm.',
   },
   {
     question: 'Do I need to visit your shop for computer repair?',
@@ -176,9 +176,9 @@ const faqs = [
       'Yes. We provide compatible SSD and RAM upgrade options for supported laptops and desktops. The suitable upgrade depends on your device model and specifications.',
   },
   {
-    question: 'Where is S.D. COMPUTER located?',
+    question: 'Where is S.D. COMPUTERS located?',
     answer:
-      'S.D. COMPUTER is located at 128/138, K-Block, Kidwai Nagar, Kanpur – 208011. Contact us for repair enquiries and pickup availability.',
+      'S.D. COMPUTERS is located at 128/138, K-Block, Kidwai Nagar, Kanpur – 208011. Contact us for repair enquiries and pickup availability.',
   },
 ]
 
@@ -198,10 +198,10 @@ export default function ComputerRepair() {
   // SEO metadata
   useEffect(() => {
     document.title =
-      'Laptop & Computer Repair in Kanpur | Doorstep Pickup | S.D. COMPUTER'
+      'Laptop & Computer Repair in Kanpur | Doorstep Pickup | S.D. COMPUTERS'
 
     const description =
-      'Looking for laptop or computer repair in Kanpur? S.D. COMPUTER offers laptop repair, desktop servicing, SSD and RAM upgrades, Windows troubleshooting and doorstep pickup and delivery in eligible areas.'
+      'Looking for laptop or computer repair in Kanpur? S.D. COMPUTERS offers laptop repair, desktop servicing, SSD and RAM upgrades, Windows troubleshooting and doorstep pickup and delivery in eligible areas.'
 
     let metaDescription = document.querySelector(
       'meta[name="description"]'
@@ -227,7 +227,7 @@ export default function ComputerRepair() {
       'https://sd-computer.com/services/computer-repair'
 
     return () => {
-      document.title = 'S.D. COMPUTER | Computer Solutions in Kanpur'
+      document.title = 'S.D. COMPUTERS | Computer Solutions in Kanpur'
     }
   }, [])
 
@@ -244,7 +244,7 @@ export default function ComputerRepair() {
     e.preventDefault()
 
     const message = `
-Hello S.D. COMPUTER!
+Hello S.D. COMPUTERS!
 
 I need computer/laptop repair services.
 
@@ -302,7 +302,7 @@ Thank you.
             <p className="mt-6 max-w-xl text-lg leading-8 text-blue-100">
               Facing laptop or desktop problems? Get reliable computer
               repair, hardware troubleshooting, SSD upgrades, Windows
-              installation and maintenance services from S.D. COMPUTER.
+              installation and maintenance services from S.D. COMPUTERS.
             </p>
 
             <div className="mt-7 rounded-xl border border-white/20 bg-white/10 p-5 backdrop-blur-sm">
@@ -332,7 +332,7 @@ Thank you.
 
               <a
                 href={getWhatsAppLink(
-                  'Hello S.D. COMPUTER, I need laptop/computer repair and would like to know about doorstep pickup.'
+                  'Hello S.D. COMPUTERS, I need laptop/computer repair and would like to know about doorstep pickup.'
                 )}
                 target="_blank"
                 rel="noreferrer"
@@ -375,7 +375,7 @@ Thank you.
               </p>
 
               <p className="mt-1 text-xl font-extrabold text-blue-950">
-                S.D. COMPUTER
+                S.D. COMPUTERS
               </p>
 
               <p className="mt-1 text-sm text-slate-600">
@@ -410,7 +410,7 @@ Thank you.
 
             <p className="mt-5 leading-8 text-slate-600">
               A computer problem shouldn't disrupt your entire day.
-              With S.D. COMPUTER's doorstep pickup and delivery facility,
+              With S.D. COMPUTERS' doorstep pickup and delivery facility,
               you can request repair assistance without necessarily
               visiting our store.
             </p>
@@ -447,7 +447,7 @@ Thank you.
 
             <a
               href={getWhatsAppLink(
-                'Hello S.D. COMPUTER, I want to arrange doorstep pickup for my laptop/computer repair in Kanpur.'
+                'Hello S.D. COMPUTERS, I want to arrange doorstep pickup for my laptop/computer repair in Kanpur.'
               )}
               target="_blank"
               rel="noreferrer"
@@ -609,7 +609,7 @@ Thank you.
 
           <div>
             <p className="font-bold uppercase tracking-widest text-red-500">
-              Why Choose S.D. COMPUTER
+              Why Choose S.D. COMPUTERS
             </p>
 
             <h2 className="mt-3 text-3xl font-extrabold text-blue-950 sm:text-4xl">
@@ -618,7 +618,7 @@ Thank you.
 
             <p className="mt-5 leading-8 text-slate-600">
               Whether your laptop is running slowly, your desktop is
-              not starting or you need a hardware upgrade, S.D. COMPUTER
+              not starting or you need a hardware upgrade, S.D. COMPUTERS
               provides repair assistance for everyday computer problems.
             </p>
 
@@ -641,7 +641,7 @@ Thank you.
 
             <a
               href={getWhatsAppLink(
-                'Hello S.D. COMPUTER, I need computer repair assistance.'
+                'Hello S.D. COMPUTERS, I need computer repair assistance.'
               )}
               target="_blank"
               rel="noreferrer"
@@ -961,14 +961,14 @@ Thank you.
             </h2>
 
             <p className="mt-3 text-red-50">
-              Contact S.D. COMPUTER for laptop and desktop repair
+              Contact S.D. COMPUTERS for laptop and desktop repair
               services in Kanpur.
             </p>
           </div>
 
           <a
             href={getWhatsAppLink(
-              'Hello S.D. COMPUTER, I need computer repair and doorstep pickup service.'
+              'Hello S.D. COMPUTERS, I need computer repair and doorstep pickup service.'
             )}
             target="_blank"
             rel="noreferrer"

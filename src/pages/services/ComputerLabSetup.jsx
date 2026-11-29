@@ -103,7 +103,7 @@ const faqs = [
   {
     question: 'Do you provide computer lab setup for schools and colleges?',
     answer:
-      'Yes. S.D. COMPUTER provides computer systems, monitors, accessories and customised computer lab solutions for schools, colleges, coaching centres and other institutions in Kanpur.',
+      'Yes. S.D. COMPUTERS provides computer systems, monitors, accessories and customised computer lab solutions for schools, colleges, coaching centres and other institutions in Kanpur.',
   },
   {
     question: 'Can I purchase 20, 30 or 50 computers in bulk?',
@@ -140,10 +140,10 @@ export default function ComputerLabSetup() {
 
   // SEO metadata
   useEffect(() => {
-    document.title = 'Computer Lab Setup in Kanpur | S.D. COMPUTER'
+    document.title = 'Computer Lab Setup in Kanpur | S.D. COMPUTERS'
 
     const description =
-      'Looking for computer lab setup in Kanpur? S.D. COMPUTER provides desktop computers, monitors, accessories and customised bulk solutions for schools, colleges, coaching centres and offices.'
+      'Looking for computer lab setup in Kanpur? S.D. COMPUTERS provides desktop computers, monitors, accessories and customised bulk solutions for schools, colleges, coaching centres and offices.'
 
     let metaDescription = document.querySelector(
       'meta[name="description"]'
@@ -158,7 +158,7 @@ export default function ComputerLabSetup() {
     metaDescription.setAttribute('content', description)
 
     return () => {
-      document.title = 'S.D. COMPUTER | Computer Solutions in Kanpur'
+      document.title = 'S.D. COMPUTERS | Computer Solutions in Kanpur'
     }
   }, [])
 
@@ -175,7 +175,7 @@ export default function ComputerLabSetup() {
     e.preventDefault()
 
     const message = `
-Hello S.D. COMPUTER!
+Hello S.D. COMPUTERS!
 
 I am interested in Computer Lab Setup.
 
@@ -224,7 +224,7 @@ Thank you.
               Build a productive computer laboratory for your school,
               college, coaching centre or office. Get desktop computers,
               monitors, accessories and customised bulk solutions from
-              S.D. COMPUTER.
+              S.D. COMPUTERS.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-4">
@@ -238,7 +238,7 @@ Thank you.
 
               <a
                 href={getWhatsAppLink(
-                  'Hello S.D. COMPUTER, I need a quotation for computer lab setup.'
+                  'Hello S.D. COMPUTERS, I need a quotation for computer lab setup.'
                 )}
                 target="_blank"
                 rel="noreferrer"
@@ -277,7 +277,7 @@ Thank you.
                 Your Institutional Technology Partner
               </p>
               <p className="mt-1 text-xl font-extrabold text-blue-950">
-                S.D. COMPUTER
+                S.D. COMPUTERS
               </p>
               <p className="mt-1 text-sm text-slate-600">
                 Kidwai Nagar, Kanpur
@@ -407,7 +407,7 @@ Thank you.
 
           <div>
             <p className="font-bold uppercase tracking-widest text-red-500">
-              Why S.D. COMPUTER
+              Why S.D. COMPUTERS
             </p>
 
             <h2 className="mt-3 text-3xl font-extrabold text-blue-950 sm:text-4xl">
@@ -416,7 +416,7 @@ Thank you.
 
             <p className="mt-5 leading-8 text-slate-600">
               Setting up a computer lab requires the right combination
-              of hardware, accessories and budget planning. S.D. COMPUTER
+              of hardware, accessories and budget planning. S.D. COMPUTERS
               helps institutions identify suitable computer solutions
               according to their requirements.
             </p>
@@ -437,7 +437,7 @@ Thank you.
 
             <a
               href={getWhatsAppLink(
-                'Hello S.D. COMPUTER, I want to discuss a computer lab project.'
+                'Hello S.D. COMPUTERS, I want to discuss a computer lab project.'
               )}
               target="_blank"
               rel="noreferrer"
@@ -588,7 +588,7 @@ Thank you.
                     rel="noreferrer"
                     className="mt-1 block text-slate-600 hover:text-red-500"
                   >
-                    Chat with S.D. COMPUTER
+                    Chat with S.D. COMPUTERS
                   </a>
                 </div>
               </div>
@@ -763,13 +763,13 @@ Thank you.
               Ready to Set Up Your Computer Lab?
             </h2>
             <p className="mt-3 text-red-50">
-              Contact S.D. COMPUTER for a customised bulk quotation in Kanpur.
+              Contact S.D. COMPUTERS for a customised bulk quotation in Kanpur.
             </p>
           </div>
 
           <a
             href={getWhatsAppLink(
-              'Hello S.D. COMPUTER, I want a customised quotation for a computer lab.'
+              'Hello S.D. COMPUTERS, I want a customised quotation for a computer lab.'
             )}
             target="_blank"
             rel="noreferrer"

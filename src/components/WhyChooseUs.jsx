@@ -29,7 +29,7 @@ export default function WhyChooseUs() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-12 text-center">
           <p className="font-bold uppercase tracking-widest text-red-600">
-            Why S.D. COMPUTER
+            Why S.D. COMPUTERS
           </p>
           <h2 className="mt-3 text-3xl font-extrabold text-blue-950 sm:text-4xl">
             Technology Solutions Under One Roof

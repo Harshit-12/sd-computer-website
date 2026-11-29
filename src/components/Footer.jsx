@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 text-center sm:flex-row sm:px-6 lg:px-8">
         <div>
           <h3 className="text-xl font-extrabold">
-            S.D. <span className="text-red-500">COMPUTER</span>
+            S.D. <span className="text-red-500">COMPUTERS</span>
           </h3>
           <p className="mt-1 text-sm text-slate-400">
             Your Technology Partner

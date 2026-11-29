@@ -12,7 +12,7 @@ export default function ContactSection() {
             Get In Touch
           </p>
           <h2 className="mt-3 text-3xl font-extrabold text-blue-950 sm:text-4xl">
-            Visit S.D. COMPUTER
+            Visit S.D. COMPUTERS
           </h2>
           <p className="mt-4 leading-7 text-slate-600">
             Looking for a laptop, computer repair or CCTV installation?

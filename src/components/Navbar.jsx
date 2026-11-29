@@ -65,7 +65,7 @@ export default function Navbar() {
 
           <div>
             <h1 className="text-xl font-extrabold tracking-tight text-blue-900">
-              S.D. <span className="text-red-600">COMPUTER</span>
+              S.D. <span className="text-red-600">COMPUTERS</span>
             </h1>
             <p className="text-[10px] font-medium tracking-[2px] text-slate-500">
               YOUR TECHNOLOGY PARTNER

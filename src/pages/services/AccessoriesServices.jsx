@@ -87,7 +87,7 @@ const processSteps = [
     icon: MessageCircle,
     title: 'Book a Service',
     description:
-      'Contact S.D. COMPUTER and tell us about your printer, projector or computer accessory problem.',
+      'Contact S.D. COMPUTERS and tell us about your printer, projector or computer accessory problem.',
   },
   {
     number: '02',
@@ -155,7 +155,7 @@ const faqs = [
   {
     question: 'Do you provide printer repair and servicing in Kanpur?',
     answer:
-      'Yes. S.D. COMPUTER provides printer troubleshooting and servicing assistance. Contact us with your printer brand and model to discuss the issue and service availability.',
+      'Yes. S.D. COMPUTERS provides printer troubleshooting and servicing assistance. Contact us with your printer brand and model to discuss the issue and service availability.',
   },
   {
     question: 'Do you provide laser printer toner refilling?',
@@ -200,10 +200,10 @@ export default function AccessoriesServices() {
   // SEO metadata
   useEffect(() => {
     document.title =
-      'Printer, Projector & Computer Accessories Services in Kanpur | S.D. COMPUTER'
+      'Printer, Projector & Computer Accessories Services in Kanpur | S.D. COMPUTERS'
 
     const description =
-      'Looking for printer repair, toner refilling or projector servicing in Kanpur? S.D. COMPUTER offers printer troubleshooting, compatible toner refilling, projector services and computer component repair in Kidwai Nagar, Kanpur.'
+      'Looking for printer repair, toner refilling or projector servicing in Kanpur? S.D. COMPUTERS offers printer troubleshooting, compatible toner refilling, projector services and computer component repair in Kidwai Nagar, Kanpur.'
 
     let metaDescription = document.querySelector(
       'meta[name="description"]'
@@ -229,7 +229,7 @@ export default function AccessoriesServices() {
       'https://sd-computer.com/services/printer-services'
 
     return () => {
-      document.title = 'S.D. COMPUTER | Computer Solutions in Kanpur'
+      document.title = 'S.D. COMPUTERS | Computer Solutions in Kanpur'
     }
   }, [])
 
@@ -246,7 +246,7 @@ export default function AccessoriesServices() {
     e.preventDefault()
 
     const message = `
-Hello S.D. COMPUTER!
+Hello S.D. COMPUTERS!
 
 I am interested in your computer accessories and servicing services.
 
@@ -303,7 +303,7 @@ Thank you.
             <p className="mt-6 max-w-xl text-lg leading-8 text-blue-100">
               From printer repair and toner refilling to projector
               servicing and computer component troubleshooting,
-              S.D. COMPUTER is your local destination for computer
+              S.D. COMPUTERS is your local destination for computer
               accessories and servicing solutions in Kanpur.
             </p>
 
@@ -318,7 +318,7 @@ Thank you.
 
               <a
                 href={getWhatsAppLink(
-                  'Hello S.D. COMPUTER, I need printer/projector/computer accessories servicing.'
+                  'Hello S.D. COMPUTERS, I need printer/projector/computer accessories servicing.'
                 )}
                 target="_blank"
                 rel="noreferrer"
@@ -358,7 +358,7 @@ Thank you.
               </p>
 
               <p className="mt-1 text-xl font-extrabold text-blue-950">
-                S.D. COMPUTER
+                S.D. COMPUTERS
               </p>
 
               <p className="mt-1 text-sm text-slate-600">
@@ -441,7 +441,7 @@ Thank you.
             <p className="mt-5 leading-8 text-slate-600">
               Having printer problems? Whether your printer is producing
               faded prints, showing paper jam errors or experiencing
-              connectivity issues, S.D. COMPUTER can help you explore
+              connectivity issues, S.D. COMPUTERS can help you explore
               suitable servicing options.
             </p>
 
@@ -474,7 +474,7 @@ Thank you.
 
             <a
               href={getWhatsAppLink(
-                'Hello S.D. COMPUTER, I need printer repair or toner refilling. Please share service availability.'
+                'Hello S.D. COMPUTERS, I need printer repair or toner refilling. Please share service availability.'
               )}
               target="_blank"
               rel="noreferrer"
@@ -504,7 +504,7 @@ Thank you.
             <p className="mt-5 leading-8 text-slate-600">
               Projectors are essential for classrooms, training
               institutes, conference rooms and presentations.
-              S.D. COMPUTER offers projector troubleshooting and
+              S.D. COMPUTERS offers projector troubleshooting and
               servicing assistance according to device requirements.
             </p>
 
@@ -530,7 +530,7 @@ Thank you.
 
             <a
               href={getWhatsAppLink(
-                'Hello S.D. COMPUTER, I need projector servicing or repair assistance.'
+                'Hello S.D. COMPUTERS, I need projector servicing or repair assistance.'
               )}
               target="_blank"
               rel="noreferrer"
@@ -708,7 +708,7 @@ Thank you.
 
           <div>
             <p className="font-bold uppercase tracking-widest text-red-500">
-              Why Choose S.D. COMPUTER
+              Why Choose S.D. COMPUTERS
             </p>
 
             <h2 className="mt-3 text-3xl font-extrabold text-blue-950 sm:text-4xl">
@@ -718,7 +718,7 @@ Thank you.
             <p className="mt-5 leading-8 text-slate-600">
               Whether you need printer servicing, toner refilling,
               projector troubleshooting or computer accessory support,
-              S.D. COMPUTER provides a convenient local point of contact
+              S.D. COMPUTERS provides a convenient local point of contact
               for your technology requirements.
             </p>
 
@@ -812,13 +812,13 @@ Thank you.
                   </h3>
                   <a
                     href={getWhatsAppLink(
-                      'Hello S.D. COMPUTER, I need a servicing quotation.'
+                      'Hello S.D. COMPUTERS, I need a servicing quotation.'
                     )}
                     target="_blank"
                     rel="noreferrer"
                     className="mt-1 block text-slate-600 hover:text-red-500"
                   >
-                    Chat with S.D. COMPUTER
+                    Chat with S.D. COMPUTERS
                   </a>
                 </div>
               </div>
@@ -1029,13 +1029,13 @@ Thank you.
             </h2>
 
             <p className="mt-3 text-red-50">
-              Contact S.D. COMPUTER for service enquiries in Kanpur.
+              Contact S.D. COMPUTERS for service enquiries in Kanpur.
             </p>
           </div>
 
           <a
             href={getWhatsAppLink(
-              'Hello S.D. COMPUTER, I need printer/projector/computer accessories servicing.'
+              'Hello S.D. COMPUTERS, I need printer/projector/computer accessories servicing.'
             )}
             target="_blank"
             rel="noreferrer"

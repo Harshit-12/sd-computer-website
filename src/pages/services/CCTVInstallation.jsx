@@ -154,7 +154,7 @@ const faqs = [
   {
     question: 'Which CCTV camera brands do you provide?',
     answer:
-      'S.D. COMPUTER offers CP PLUS CCTV camera solutions along with other camera options depending on availability and customer requirements. Contact us to confirm the available models.',
+      'S.D. COMPUTERS offers CP PLUS CCTV camera solutions along with other camera options depending on availability and customer requirements. Contact us to confirm the available models.',
   },
   {
     question: 'What is the difference between IP cameras and HD cameras?',
@@ -164,7 +164,7 @@ const faqs = [
   {
     question: 'Do you provide CCTV installation in Kanpur?',
     answer:
-      'Yes. S.D. COMPUTER is based in Kidwai Nagar, Kanpur and provides CCTV installation solutions across Kanpur. Contact us to discuss your location and project requirements.',
+      'Yes. S.D. COMPUTERS is based in Kidwai Nagar, Kanpur and provides CCTV installation solutions across Kanpur. Contact us to discuss your location and project requirements.',
   },
   {
     question: 'Can I view CCTV cameras on my mobile phone?',
@@ -179,7 +179,7 @@ const faqs = [
   {
     question: 'Do you provide CCTV maintenance and support?',
     answer:
-      'You can contact S.D. COMPUTER for CCTV troubleshooting and support. Maintenance or AMC arrangements can be discussed according to the system and service requirements.',
+      'You can contact S.D. COMPUTERS for CCTV troubleshooting and support. Maintenance or AMC arrangements can be discussed according to the system and service requirements.',
   },
 ]
 
@@ -199,10 +199,10 @@ export default function CCTVInstallation() {
   // SEO metadata
   useEffect(() => {
     document.title =
-      'CCTV Installation in Kanpur | CP PLUS IP & HD Cameras | S.D. COMPUTER'
+      'CCTV Installation in Kanpur | CP PLUS IP & HD Cameras | S.D. COMPUTERS'
 
     const description =
-      'Looking for CCTV installation in Kanpur? S.D. COMPUTER offers CP PLUS IP cameras, HD CCTV cameras, DVR, NVR, mobile viewing and CCTV installation solutions for homes, shops, offices and institutions.'
+      'Looking for CCTV installation in Kanpur? S.D. COMPUTERS offers CP PLUS IP cameras, HD CCTV cameras, DVR, NVR, mobile viewing and CCTV installation solutions for homes, shops, offices and institutions.'
 
     let metaDescription = document.querySelector(
       'meta[name="description"]'
@@ -228,7 +228,7 @@ export default function CCTVInstallation() {
       'https://sd-computer.com/services/cctv-installation'
 
     return () => {
-      document.title = 'S.D. COMPUTER | Computer Solutions in Kanpur'
+      document.title = 'S.D. COMPUTERS | Computer Solutions in Kanpur'
     }
   }, [])
 
@@ -245,7 +245,7 @@ export default function CCTVInstallation() {
     e.preventDefault()
 
     const message = `
-Hello S.D. COMPUTER!
+Hello S.D. COMPUTERS!
 
 I am interested in CCTV installation services.
 
@@ -303,7 +303,7 @@ Thank you.
 
             <p className="mt-6 max-w-xl text-lg leading-8 text-blue-100">
               Protect your home, office, shop or institution with
-              reliable CCTV surveillance solutions from S.D. COMPUTER.
+              reliable CCTV surveillance solutions from S.D. COMPUTERS.
               Explore CP PLUS IP-based cameras, HD CCTV cameras,
               DVR, NVR and professional installation solutions.
             </p>
@@ -363,7 +363,7 @@ Thank you.
               </p>
 
               <p className="mt-1 text-xl font-extrabold text-blue-950">
-                S.D. COMPUTER
+                S.D. COMPUTERS
               </p>
 
               <p className="mt-1 text-sm text-slate-600">
@@ -398,7 +398,7 @@ Thank you.
             </h2>
 
             <p className="mt-5 leading-8 text-slate-600">
-              S.D. COMPUTER offers CP PLUS CCTV camera solutions for
+              S.D. COMPUTERS offers CP PLUS CCTV camera solutions for
               residential and commercial security requirements. Choose
               from IP-based cameras, HD cameras and compatible recording
               systems according to your site and budget.
@@ -430,7 +430,7 @@ Thank you.
 
             <a
               href={getWhatsAppLink(
-                'Hello S.D. COMPUTER, I want to know about CP PLUS IP and HD CCTV camera options.'
+                'Hello S.D. COMPUTERS, I want to know about CP PLUS IP and HD CCTV camera options.'
               )}
               target="_blank"
               rel="noreferrer"
@@ -613,7 +613,7 @@ Thank you.
             </p>
 
             <h2 className="mt-3 text-3xl font-extrabold text-blue-950 sm:text-4xl">
-              Choose S.D. COMPUTER for CCTV Installation in Kanpur
+              Choose S.D. COMPUTERS for CCTV Installation in Kanpur
             </h2>
 
             <p className="mt-5 leading-8 text-slate-600">
@@ -645,7 +645,7 @@ Thank you.
 
             <a
               href={getWhatsAppLink(
-                'Hello S.D. COMPUTER, I want to discuss CCTV installation for my property in Kanpur.'
+                'Hello S.D. COMPUTERS, I want to discuss CCTV installation for my property in Kanpur.'
               )}
               target="_blank"
               rel="noreferrer"
@@ -738,13 +738,13 @@ Thank you.
 
                   <a
                     href={getWhatsAppLink(
-                      'Hello S.D. COMPUTER, I need CCTV installation information.'
+                      'Hello S.D. COMPUTERS, I need CCTV installation information.'
                     )}
                     target="_blank"
                     rel="noreferrer"
                     className="mt-1 block text-slate-600 hover:text-red-500"
                   >
-                    Chat with S.D. COMPUTER
+                    Chat with S.D. COMPUTERS
                   </a>
                 </div>
               </div>
@@ -974,14 +974,14 @@ Thank you.
             </h2>
 
             <p className="mt-3 text-red-50">
-              Contact S.D. COMPUTER for CP PLUS cameras and CCTV
+              Contact S.D. COMPUTERS for CP PLUS cameras and CCTV
               installation solutions in Kanpur.
             </p>
           </div>
 
           <a
             href={getWhatsAppLink(
-              'Hello S.D. COMPUTER, I want a CCTV installation quotation.'
+              'Hello S.D. COMPUTERS, I want a CCTV installation quotation.'
             )}
             target="_blank"
             rel="noreferrer"

@@ -2,7 +2,7 @@ import { MessageCircle, ArrowUpRight, CheckCircle2 } from 'lucide-react'
 import { getWhatsAppLink } from '../utils/whatsapp'
 
 export default function AccessoryCard({ product }) {
-  const message = `Hello S.D. COMPUTER, I am interested in ${product.name}. Please share current availability, exact specifications and price.`
+  const message = `Hello S.D. COMPUTERS, I am interested in ${product.name}. Please share current availability, exact specifications and price.`
 
   return (
     <article className="group overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition duration-300 hover:-translate-y-1 hover:shadow-xl">

@@ -7,7 +7,7 @@ export default function Laptops() {
     <main>
       <section className="bg-blue-950 px-4 py-16 text-center text-white">
         <p className="font-bold uppercase tracking-widest text-red-400">
-          S.D. COMPUTER • KIDWAI NAGAR
+          S.D. COMPUTERS • KIDWAI NAGAR
         </p>
         <h1 className="mt-3 text-4xl font-extrabold">
           Refurbished Business Laptops

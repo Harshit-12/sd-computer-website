@@ -2,7 +2,7 @@ import { CheckCircle2, MessageCircle } from 'lucide-react'
 import { getWhatsAppLink } from '../utils/whatsapp'
 
 export default function ProductDetailCard({ product, enquiry }) {
-  const message = `Hello S.D. COMPUTER, I am interested in ${product.name}. Please share current availability and exact specifications.`
+  const message = `Hello S.D. COMPUTERS, I am interested in ${product.name}. Please share current availability and exact specifications.`
 
   return (
     <article className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">

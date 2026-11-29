@@ -21,7 +21,7 @@ export default function Hero() {
           <p className="mt-6 max-w-xl text-lg leading-8 text-slate-600">
             Explore new and refurbished laptops, desktop computers,
             accessories, repair services and professional CCTV solutions
-            at S.D. COMPUTER, Kidwai Nagar.
+            at S.D. COMPUTERS, Kidwai Nagar.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
@@ -33,7 +33,7 @@ export default function Hero() {
             </a>
 
             <a
-              href={getWhatsAppLink('Hello S.D. COMPUTER, I would like to enquire about your products and services.')}
+              href={getWhatsAppLink('Hello S.D. COMPUTERS, I would like to enquire about your products and services.')}
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-2 rounded-lg border-2 border-blue-900 px-6 py-3.5 font-bold text-blue-900 transition hover:bg-blue-50"

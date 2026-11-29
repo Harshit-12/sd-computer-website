@@ -12,7 +12,7 @@ export default function Accessories() {
 
         <div className="relative mx-auto max-w-4xl">
           <p className="font-bold uppercase tracking-[3px] text-red-400">
-            S.D. COMPUTER • KIDWAI NAGAR, KANPUR
+            S.D. COMPUTERS • KIDWAI NAGAR, KANPUR
           </p>
 
           <h1 className="mt-5 text-4xl font-extrabold leading-tight sm:text-5xl">
@@ -37,7 +37,7 @@ export default function Accessories() {
             </a>
 
             <a
-              href={getWhatsAppLink('Hello S.D. COMPUTER, I want to enquire about computer components and accessories.')}
+              href={getWhatsAppLink('Hello S.D. COMPUTERS, I want to enquire about computer components and accessories.')}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-lg border border-white px-7 py-3.5 font-bold text-white hover:bg-white hover:text-blue-950"
@@ -87,13 +87,13 @@ export default function Accessories() {
           </h2>
 
           <p className="mx-auto mt-4 max-w-2xl leading-7 text-blue-100">
-            Contact S.D. COMPUTER for current availability,
+            Contact S.D. COMPUTERS for current availability,
             specifications and pricing. Our team can help you
             find the right component for your requirements.
           </p>
 
           <a
-            href={getWhatsAppLink('Hello S.D. COMPUTER, I am looking for a computer component. Please help me with availability and pricing.')}
+            href={getWhatsAppLink('Hello S.D. COMPUTERS, I am looking for a computer component. Please help me with availability and pricing.')}
             target="_blank"
             rel="noopener noreferrer"
             className="mt-7 inline-flex items-center gap-2 rounded-lg bg-red-600 px-7 py-3.5 font-bold text-white hover:bg-red-700"
