@@ -1,4 +1,5 @@
-import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
+import { useEffect } from 'react'
 
 import Home from './pages/products/Home'
 import Laptops from './pages/products/Laptops'
@@ -13,6 +14,17 @@ import Accessories from './pages/products/Accessories'
 import CCTVInstallation from './pages/services/CCTVInstallation'
 import ComputerRepair from './pages/services/ComputerRepair'
 import AccessoriesServices from './pages/services/AccessoriesServices'
+
+function ScrollToTop() {
+  const { pathname } = useLocation()
+
+  useEffect(() => {
+    window.scrollTo(0, 0)
+  }, [pathname])
+
+  return null
+}
+
 function ProductLayout({ children }) {
   return (
     <>
@@ -27,6 +39,7 @@ function ProductLayout({ children }) {
 export default function App() {
   return (
     <BrowserRouter>
+      <ScrollToTop />
       <Routes>
         <Route path="/" element={<Home />} />
 
