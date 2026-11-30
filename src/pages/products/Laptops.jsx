@@ -10,7 +10,7 @@ export default function Laptops() {
           S.D. COMPUTERS • KIDWAI NAGAR
         </p>
         <h1 className="mt-3 text-4xl font-extrabold">
-          Refurbished Business Laptops
+          New & Refurbished Business Laptops
         </h1>
         <p className="mx-auto mt-4 max-w-2xl leading-7 text-blue-100">
           Explore business and everyday laptops from popular brands.
@@ -22,6 +22,51 @@ export default function Laptops() {
         <p className="mt-2 text-sm text-blue-200">
           Indicative range for listed refurbished laptop categories
         </p>
+      </section>
+
+      <section className="bg-slate-50 px-4 py-16 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-7xl">
+          <div className="mx-auto max-w-3xl text-center">
+            <p className="font-bold uppercase tracking-widest text-red-600">
+              A smarter way to choose
+            </p>
+            <h2 className="mt-3 text-3xl font-extrabold text-blue-950">
+              What Is a Refurbished Laptop?
+            </h2>
+            <p className="mt-4 leading-7 text-slate-600">
+              A refurbished laptop is a previously owned or returned device
+              that is prepared for resale. It can be a practical alternative
+              to buying new, with the exact condition, specifications and
+              warranty depending on the individual laptop.
+            </p>
+          </div>
+
+          <div className="mt-10 grid gap-6 md:grid-cols-2">
+            <article className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
+              <h3 className="text-xl font-bold text-blue-950">
+                Why can it be great value for money?
+              </h3>
+              <p className="mt-3 leading-7 text-slate-600">
+                Refurbished laptops can cost less than comparable new models,
+                making useful features and business-class options more
+                accessible. That can leave more room in your budget for the
+                configuration that matters to you.
+              </p>
+            </article>
+
+            <article className="rounded-2xl border border-slate-200 bg-white p-7 shadow-sm">
+              <h3 className="text-xl font-bold text-blue-950">
+                Choose the right one for your needs
+              </h3>
+              <p className="mt-3 leading-7 text-slate-600">
+                Compare the processor generation, RAM, SSD, screen and battery
+                condition for each available unit. Share how you plan to use
+                your laptop, and we can help you review the available options
+                and their individual warranty details.
+              </p>
+            </article>
+          </div>
+        </div>
       </section>
 
       <section className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">

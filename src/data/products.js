@@ -1,7 +1,7 @@
 export const products = [
   {
     id: 1,
-    name: 'Refurbished Laptops',
+    name: 'New & Refurbished Laptops',
     description: 'Explore HP, Dell, Lenovo, ASUS, Acer and Samsung laptops.',
     image: '/images/refurbished-laptop.jpg',
     link: '/products/laptops',

@@ -49,6 +49,92 @@ export default function Accessories() {
         </div>
       </section>
 
+      <section className="relative overflow-hidden bg-white px-4 py-16 sm:px-6 lg:px-8">
+        <div className="pointer-events-none absolute -right-24 -top-24 h-72 w-72 rounded-full bg-blue-100/70 blur-3xl" />
+        <div className="relative mx-auto max-w-7xl">
+          <div className="grid gap-10 lg:grid-cols-[1fr_0.85fr] lg:items-center">
+            <div>
+              <p className="font-bold uppercase tracking-widest text-red-600">
+                Build. Upgrade. Get connected.
+              </p>
+              <h2 className="mt-3 text-3xl font-extrabold leading-tight text-blue-950 sm:text-4xl">
+                Computer Components & Accessories in Kanpur
+              </h2>
+              <p className="mt-5 leading-7 text-slate-600">
+                The right computer components can help you put together a
+                desktop, refresh an existing PC or create a more comfortable
+                workspace. Explore processors, motherboards, desktop RAM, SSDs,
+                hard drives, monitors, keyboards, mice and UPS options at
+                S.D. Computers in Kidwai Nagar, Kanpur.
+              </p>
+              <p className="mt-4 leading-7 text-slate-600">
+                Whether you are setting up a home computer, equipping an
+                office or looking for a practical PC upgrade, start with what
+                you need your system to do. Then compare compatible parts,
+                specifications and budget before choosing.
+              </p>
+              <a
+                href="#accessories"
+                className="mt-7 inline-flex items-center rounded-lg bg-blue-950 px-6 py-3 font-bold text-white transition hover:bg-red-600"
+              >
+                Find parts for your setup
+              </a>
+            </div>
+
+            <div className="grid gap-4 sm:grid-cols-2">
+              <article className="rounded-2xl border border-slate-200 bg-slate-50 p-6 transition hover:-translate-y-1 hover:shadow-lg">
+                <span className="text-sm font-extrabold tracking-widest text-red-600">
+                  01 / UPGRADE
+                </span>
+                <h3 className="mt-3 text-xl font-bold text-blue-950">
+                  Make everyday tasks feel smoother
+                </h3>
+                <p className="mt-3 text-sm leading-6 text-slate-600">
+                  A compatible SSD or RAM upgrade may help improve system
+                  responsiveness and support everyday multitasking.
+                </p>
+              </article>
+              <article className="rounded-2xl border border-slate-200 bg-slate-50 p-6 transition hover:-translate-y-1 hover:shadow-lg sm:translate-y-8">
+                <span className="text-sm font-extrabold tracking-widest text-red-600">
+                  02 / BUILD
+                </span>
+                <h3 className="mt-3 text-xl font-bold text-blue-950">
+                  Choose parts that work together
+                </h3>
+                <p className="mt-3 text-sm leading-6 text-slate-600">
+                  Match the processor, motherboard, memory type, storage
+                  interface and cabinet to your build before purchasing.
+                </p>
+              </article>
+              <article className="rounded-2xl border border-slate-200 bg-slate-50 p-6 transition hover:-translate-y-1 hover:shadow-lg">
+                <span className="text-sm font-extrabold tracking-widest text-red-600">
+                  03 / WORKSPACE
+                </span>
+                <h3 className="mt-3 text-xl font-bold text-blue-950">
+                  Complete your desk setup
+                </h3>
+                <p className="mt-3 text-sm leading-6 text-slate-600">
+                  Find monitors and everyday keyboard and mouse options for
+                  home, study or office use.
+                </p>
+              </article>
+              <article className="rounded-2xl border border-slate-200 bg-slate-50 p-6 transition hover:-translate-y-1 hover:shadow-lg sm:translate-y-8">
+                <span className="text-sm font-extrabold tracking-widest text-red-600">
+                  04 / PROTECT
+                </span>
+                <h3 className="mt-3 text-xl font-bold text-blue-950">
+                  Plan for power interruptions
+                </h3>
+                <p className="mt-3 text-sm leading-6 text-slate-600">
+                  Consider a UPS sized for your connected equipment and
+                  required backup needs.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Catalogue */}
       <section id="accessories" className="bg-slate-50 py-16">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
