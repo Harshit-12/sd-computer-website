@@ -8,6 +8,7 @@ import ContactSection from '../../components/ContactSection'
 import Footer from '../../components/Footer'
 import WhatsAppButton from '../../components/WhatsAppButton'
 import GoogleReview from '../../components/GoogleReview'
+import TrustStats from '../../components/TrustStats'
 
 export default function Home() {
   useEffect(() => {
@@ -24,6 +25,8 @@ export default function Home() {
 
       <main>
         <Hero />
+        
+      <TrustStats />
         <Categories />
         <Services />
         <WhyChooseUs />

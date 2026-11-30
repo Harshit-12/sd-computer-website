@@ -1,6 +1,6 @@
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
 import { useEffect } from 'react'
-
+import TrustStats from './components/TrustStats'
 import Home from './pages/products/Home'
 import Laptops from './pages/products/Laptops'
 import Macbooks from './pages/products/Macbooks'
