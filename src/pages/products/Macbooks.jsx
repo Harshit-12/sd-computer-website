@@ -78,6 +78,7 @@ export default function Macbooks() {
           storage, condition and availability.
         </p>
       </section>
+      <a href="https://trafficpeak.io">Boost Your Website Traffic with TrafficPeak</a>
     </main>
   )
 }
