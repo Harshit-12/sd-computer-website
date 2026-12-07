@@ -133,10 +133,10 @@ export default function SpecialOffers() {
 
             <div className="flex-1">
               <h3 className="text-2xl font-bold text-white">
-                Complete Computer Care
+                Complete Computer & IT Solutions
               </h3>
               <p className="mt-2 leading-7 text-blue-100">
-                Desktop and laptop repair, printer servicing and repairs,
+                New Desktop & Laptops, CCT Camera Installation, Complete desktop and laptop repair, printer servicing and repairs,
                 and computer accessories at reasonable prices.
               </p>
             </div>
@@ -166,7 +166,6 @@ export default function SpecialOffers() {
 
           <div className="mt-8 flex flex-col items-center justify-center gap-3 text-sm text-blue-100 sm:flex-row sm:gap-8">
             <span>📞 7007821129 | 9455816112 | 9580123918</span>
-            <span>🌐 sd-computers.in</span>
           </div>
 
           <div className="mt-5 flex items-center justify-center gap-2 text-xs text-blue-200">
