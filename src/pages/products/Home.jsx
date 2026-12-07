@@ -9,7 +9,7 @@ import Footer from '../../components/Footer'
 import WhatsAppButton from '../../components/WhatsAppButton'
 import GoogleReview from '../../components/GoogleReview'
 import TrustStats from '../../components/TrustStats'
-
+import SpecialOffers from "../../components/SpecialOffers";
 export default function Home() {
   useEffect(() => {
     const { hostname, pathname, search, hash } = window.location
@@ -30,7 +30,7 @@ export default function Home() {
         <Categories />
         <Services />
         <WhyChooseUs />
-
+        <SpecialOffers />
         <GoogleReview />
 
         <ContactSection />

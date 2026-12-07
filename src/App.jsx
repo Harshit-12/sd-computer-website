@@ -14,6 +14,7 @@ import Accessories from './pages/products/Accessories'
 import CCTVInstallation from './pages/services/CCTVInstallation'
 import ComputerRepair from './pages/services/ComputerRepair'
 import AccessoriesServices from './pages/services/AccessoriesServices'
+import SpecialOffers from "./components/SpecialOffers";
 
 function ScrollToTop() {
   const { pathname } = useLocation()
