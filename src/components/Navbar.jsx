@@ -3,11 +3,13 @@ import { useState, useEffect } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
 import { BUSINESS } from '../utils/whatsapp'
 
+
 const navLinks = [
   { label: 'Home', href: '/' },
   { label: 'Products', href: '/#products' },
   { label: 'Services', href: '/#services' },
   { label: 'About', href: '/#about' },
+  { label: 'Blogs', href: '/blogs' },
   { label: 'Contact', href: '/#contact' },
 ]
 

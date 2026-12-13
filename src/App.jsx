@@ -15,6 +15,8 @@ import CCTVInstallation from './pages/services/CCTVInstallation'
 import ComputerRepair from './pages/services/ComputerRepair'
 import AccessoriesServices from './pages/services/AccessoriesServices'
 import SpecialOffers from "./components/SpecialOffers";
+import BlogsPage from "./pages/blog/BlogsPage";
+import BlogDetailPage from "./pages/blog/BlogDetailPage";
 
 function ScrollToTop() {
   const { pathname } = useLocation()
@@ -43,7 +45,25 @@ export default function App() {
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<Home />} />
+        {/* Blog Listing Page */}
+      <Route
+        path="/blogs"
+        element={
+          <ProductLayout>
+            <BlogsPage />
+          </ProductLayout>
+        }
+      />
 
+  {/* Individual Blog Article Page */}
+      <Route
+        path="/blogs/:slug"
+        element={
+          <ProductLayout>
+            <BlogDetailPage />
+          </ProductLayout>
+        }
+/>
         <Route
           path="/products/laptops"
           element={<ProductLayout><Laptops /></ProductLayout>}
